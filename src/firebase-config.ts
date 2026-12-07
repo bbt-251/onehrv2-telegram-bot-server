@@ -14,7 +14,7 @@ interface FirebaseConfig {
 }
 
 // Manually defined prefixes to match the .env variables
-const prefixes = ['DEVELOPMENT', 'DEV', 'INT', 'CARGOLINK_INT', 'CARGOLINK_PROD', 'KOMARI']
+const prefixes = ['DEVELOPMENT', 'DEV', 'INT', 'CARGOLINK_PROD', 'KOMARI_PROD', 'MELEHK_PROD']
 
 // Store Firestore db instances
 const dbInstances: Record<string, any> = {} // eslint-disable-line @typescript-eslint/no-explicit-any
