@@ -23,6 +23,7 @@
   "type": "commonjs",
   "dependencies": {
     "body-parser": "^2.2.0",
+    "tslib": "^2.8.1",
     "dayjs": "^1.11.18",
     "dayjs-plugin-utc": "^0.1.2",
     "dotenv": "^17.2.3",
