@@ -1,3 +1,5 @@
+packages:
+  - '.'
 allowBuilds:
-  '@firebase/util': set this to true or false
-  protobufjs: set this to true or false
+  '@firebase/util': true
+  protobufjs: true
