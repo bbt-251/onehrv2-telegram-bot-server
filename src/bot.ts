@@ -106,12 +106,11 @@ bot.on('message', (msg: TelegramMessage) => {
     }
     // Handle phone number as text
     else if (text && (/^[+]?[0-9\s\-()]{10,15}$/).test(text)) {
-        const cleanPhone = text.replace(/[\s\-()]/g, '');
-        const normalizedPhone = cleanPhone.startsWith('+') ? cleanPhone : '+' + cleanPhone;
-        handleContactShare(chatId, {
-            phone_number: normalizedPhone,
-            first_name: msg.from?.first_name || 'User'
-        });
+        sendMessage(
+            chatId,
+            'Please share your phone number by pressing the button',
+            createContactKeyboard()
+        );
     }
 
     // Handle static location or start of a live location
